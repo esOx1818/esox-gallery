@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESOX — Analog Film Photography</title>
+  <meta name="description" content="ESOX — Analog film photography shot exclusively with Soviet Zenit cameras on 35mm film." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div class="site-title">
+          <h1>ESOX</h1>
+          <p class="subtitle">ANALOG FILM PHOTOGRAPHY<br>Soviet Zenit Cameras — 35mm Film</p>
+        </div>
+        <div class="header-filters">
+          <button class="filter-btn" data-filter="bw">B&amp;W</button>
+          <button class="filter-btn" data-filter="color">COLOR</button>
+          <button class="filter-btn active" data-filter="all">ALL</button>
+        </div>
+      </div>
+      <div class="header-rule"></div>
+      <div class="controls-row">
+        <div class="sort-controls">
+          <button class="sort-btn active" data-sort="date">BY DATE <span class="sort-arrow">&#9660;</span></button>
+          <button class="sort-btn" data-sort="camera">BY CAMERA <span class="sort-arrow" style="display:none">&#9660;</span></button>
+          <button class="sort-btn" data-sort="film">BY FILM <span class="sort-arrow" style="display:none">&#9660;</span></button>
+        </div>
+        <div class="view-controls">
+          <button class="view-btn active" data-view="grid">&#9638; GRID</button>
+          <button class="view-btn" data-view="contact">&#9636; CONTACT</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <div class="manifesto">
+        In a world where everyone photographs, few still see.<br>
+        ESOX is not a portfolio. It is a position.<br>
+        Shot on film. One frame at a time. No second chances.
+      </div>
+
+      <div id="loading">LOADING FRAMES...</div>
+
+      <div id="empty-state">
+        <span class="empty-title">NO PHOTOGRAPHS LOADED</span>
+        <span class="empty-hint">Run deploy-prep.py to generate the photo manifest</span>
+      </div>
+
+      <div id="gallery-grid"></div>
+
+      <div id="contact-sheet"></div>
+
+    </div>
+  </main>
+
+  <div id="lightbox">
+    <button id="lightbox-close">&#215;</button>
+    <div id="lightbox-count"></div>
+    <div class="lightbox-body">
+      <button id="lightbox-prev">&#8249;</button>
+      <div class="lightbox-photo-wrap">
+        <img id="lightbox-blur" src="" alt="" />
+        <img id="lightbox-img" src="" alt="" />
+        <div id="lightbox-meta"></div>
+      </div>
+      <button id="lightbox-next">&#8250;</button>
+    </div>
+    <div class="lightbox-strip-wrap">
+      <div id="lightbox-strip"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <span class="footer-title">ESOX — ANALOG FILM PHOTOGRAPHY</span>
+      <p>Soviet Zenit Cameras · 35mm Film · București, România</p>
+      <div class="footer-rule"></div>
+      <p>Shot on film. Developed in darkness.</p>
+    </div>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+</body>
+</html>
